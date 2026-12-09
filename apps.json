@@ -1,0 +1,38 @@
+{
+  "name": "NetFlow Releases",
+  "identifier": "com.parbindersran.netflow.source",
+  "subtitle": "Live iOS Net Speed Monitor, Dynamic Island, PiP Pill & Data Usage Tracker",
+  "website": "https://parbindersran.github.io/NetFlow-Releases/",
+  "sourceURL": "https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json",
+  "apps": [
+    {
+      "name": "NetFlow",
+      "bundleIdentifier": "com.parbindersran.NetFlow",
+      "developerName": "Parbinder Singh Sran",
+      "subtitle": "Live Net Speed, Dynamic Island, PiP Pill & Data Tracker",
+      "localizedDescription": "NetFlow monitors live download and upload speed continuously in-app, on Dynamic Island, Lock Screen Live Activities, customizable Widgets, and a floating Picture-in-Picture (PiP) pill. Includes a Live Speed Stopwatch with Laps, Data Usage Tracking, Device & Network Inspector, Secondary Speed Test, and 100% on-device storage with Backup & Restore.",
+      "iconURL": "https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/assets/app-icon.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.5.2",
+          "date": "2026-12-10",
+          "localizedDescription": "v0.5.2: Reworked floating PiP speed pill (full-opacity display layer, BGRA rendering, CMTimebase, KVO readiness, error diagnostics, simulator crash guard), improved theme contrast across Settings & Tabs, live PiP preview pill, keyboard Done bar, Home metric tiles, pill range selectors, and Tools loading spinners.",
+          "downloadURL": "https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.2/NetFlow-v0.5.2.ipa",
+          "size": 1237569,
+          "sha256": "303fc9040726f16c4210e14d41f495b269758b0a821ee21859d0a5e2511a09c0",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSUserNotificationsUsageDescription": "Optional alerts when connection drops, returns, or reaches your data plan limits."
+        }
+      }
+    }
+  ]
+}
