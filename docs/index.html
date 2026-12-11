@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>NetFlow for iOS — Official Releases</title>
-  <meta name="description" content="Download NetFlow for iOS: Live Net Speed Monitor, Floating PiP Pill, Dynamic Island Live Activity & Data Usage Tracker by Parbinder Singh Sran." />
+  <title>NetFlow — iOS &amp; Android Official Releases</title>
+  <meta name="description" content="Download NetFlow for Android (.apk) and iOS (.ipa): Live Net Speed Monitor, Floating Overlay Pill, Status Bar & Dynamic Island, and 100% On-Device Data Tracker by Parbinder Singh Sran." />
   <link rel="icon" type="image/png" href="app-icon.png" />
   <style>
     :root {
@@ -24,12 +24,12 @@
       color: var(--text);
       background:
         radial-gradient(900px 500px at 15% -10%, rgba(14, 165, 233, 0.25), transparent 60%),
-        radial-gradient(700px 450px at 85% 0%, rgba(16, 185, 129, 0.18), transparent 55%),
+        radial-gradient(700px 450px at 85% 0%, rgba(16, 185, 129, 0.2), transparent 55%),
         var(--bg);
       line-height: 1.55;
     }
     .wrap {
-      max-width: 920px;
+      max-width: 960px;
       margin: 0 auto;
       padding: 40px 20px 72px;
     }
@@ -119,6 +119,12 @@
       transition: transform 0.12s ease, opacity 0.12s ease;
     }
     .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-android {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 10px 24px rgba(16, 185, 129, 0.28);
+    }
     .btn-primary {
       background: linear-gradient(135deg, var(--accent), #0284c7);
       color: #fff;
@@ -131,7 +137,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 16px;
       margin-top: 22px;
     }
@@ -173,7 +179,7 @@
       padding: 8px 0;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
-    .meta-table td:first-child { color: var(--muted); width: 130px; }
+    .meta-table td:first-child { color: var(--muted); width: 120px; }
     .meta-table tr:last-child td { border-bottom: none; }
     .footer {
       margin-top: 36px;
@@ -188,22 +194,23 @@
   <div class="wrap">
     <nav class="topbar">
       <a href="https://github.com/Parbindersran">← @Parbindersran Profile</a>
-      <a href="https://github.com/Parbindersran/NetFlow-Releases">GitHub Releases Repo ↗</a>
+      <a href="https://github.com/Parbindersran/NetFlow-Releases/releases">GitHub Releases ↗</a>
     </nav>
 
     <section class="hero">
       <img src="app-icon.png" alt="NetFlow App Icon" />
       <div>
-        <h1>NetFlow for iOS</h1>
-        <p class="subtitle">Always-on live speed monitor, floating PiP pill, Dynamic Island Live Activity, and 100% on-device data usage tracker.</p>
+        <h1>NetFlow for iOS &amp; Android</h1>
+        <p class="subtitle">Always-on live speed monitor, floating overlay pill, status-bar &amp; Dynamic Island speed indicator, and 100% on-device data usage tracker.</p>
         <div class="badges">
-          <span class="badge blue">v0.5.3 Latest</span>
-          <span class="badge">iOS 17.0+</span>
-          <span class="badge green">100% On-Device Privacy</span>
+          <span class="badge green">Android v0.5.4 (APK)</span>
+          <span class="badge blue">iOS v0.5.3 (IPA)</span>
+          <span class="badge">100% On-Device Privacy</span>
           <span class="badge">By Parbinder Singh Sran</span>
         </div>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa">⬇️ Download IPA (v0.5.3)</a>
+          <a class="btn btn-android" href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.4-android/NetFlow-Android-v0.5.4.apk">🤖 Download Android APK (v0.5.4)</a>
+          <a class="btn btn-primary" href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa">🍎 Download iOS IPA (v0.5.3)</a>
           <a class="btn btn-secondary" href="altstore://source?url=https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json">Add to AltStore</a>
           <a class="btn btn-secondary" href="sidestore://source?url=https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json">Add to SideStore</a>
         </div>
@@ -212,42 +219,46 @@
 
     <div class="grid">
       <section class="card">
-        <h2>Release Details (v0.5.3)</h2>
+        <h2>Android Release (v0.5.4)</h2>
+        <table class="meta-table">
+          <tr><td>Released</td><td>2026-12-11</td></tr>
+          <tr><td>File Name</td><td><code>NetFlow-Android-v0.5.4.apk</code></td></tr>
+          <tr><td>Size</td><td>1.29 MiB (1,355,564 bytes)</td></tr>
+          <tr><td>Min OS</td><td>Android 8.0+ (API 26–35)</td></tr>
+          <tr><td>Package ID</td><td><code>com.parbindersran.netflow</code></td></tr>
+        </table>
+        <div class="codebox">SHA-256: b8601650ca60f7d2c36ffd94a25ceeae301794bdfe3cb3bdcbdbce9ee0e7131d</div>
+      </section>
+
+      <section class="card">
+        <h2>iOS Release (v0.5.3)</h2>
         <table class="meta-table">
           <tr><td>Released</td><td>2026-12-11</td></tr>
           <tr><td>File Name</td><td><code>NetFlow-v0.5.3.ipa</code></td></tr>
           <tr><td>Size</td><td>1.29 MiB (1,352,745 bytes)</td></tr>
+          <tr><td>Min OS</td><td>iOS 17.0+</td></tr>
           <tr><td>Bundle ID</td><td><code>com.parbindersran.NetFlow</code></td></tr>
         </table>
-        <div class="codebox" id="sha">SHA-256: 36705604ad50b0732bb2b55392643c6b110ec897f6be855799a1e84fc369555a</div>
-      </section>
-
-      <section class="card">
-        <h2>AltStore / SideStore Source</h2>
-        <p>Add this feed URL once to receive future NetFlow updates automatically inside AltStore or SideStore:</p>
-        <div class="codebox" id="sourceUrl">https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json</div>
-        <button class="btn btn-secondary" type="button" onclick="copySource()">Copy Source URL</button>
-        <span id="copyState" style="margin-left: 10px; font-size: 13px; color: #6ee7b7;"></span>
+        <div class="codebox">SHA-256: 36705604ad50b0732bb2b55392643c6b110ec897f6be855799a1e84fc369555a</div>
       </section>
     </div>
 
     <div class="grid">
       <section class="card">
-        <h2>What's New in v0.5.3</h2>
+        <h2>Android v0.5.4 Highlights</h2>
         <ul>
-          <li><strong>Dynamic Island &amp; Lock Screen Refresh:</strong> Re-adopts active Live Activities, syncs units across extensions, adds background transition sampling, and adds a 1-tap <code>↻ Refresh</code> button right on the Lock Screen card.</li>
-          <li><strong>Tight-Fit PiP Pill &amp; Themes:</strong> Hugs text &amp; icons tightly with <code>+</code>/<code>−</code> controls (<code>8–34 pt</code>), 4 pill styles, and optional live Ping inside PiP.</li>
-          <li><strong>Ping, Awake HUD, 10 Languages &amp; Stability:</strong> Live 4s Ping/Jitter/Loss, Keep Screen Awake, Activity readiness badges, editable GB limits (<code>0 = Unlimited</code>), Carrier Offset, Stability Score, Daily Summary Alert, PNG export, and searchable Settings.</li>
+          <li><strong>24/7 Status-Bar Monitor:</strong> Foreground notification continuously displays live download/upload speed, ping, and today's Wi-Fi &amp; mobile usage.</li>
+          <li><strong>Battery-Sized Floating Pill Overlay:</strong> Draggable pill overlay (`6–28 sp`, `+`/`−` sizing), Minimal numbers-only or Full mode, 4 themes, works over every app.</li>
+          <li><strong>All NetFlow Pro Tools:</strong> Live Speed Stopwatch + Laps, 7 graph styles, Chart &amp; Table-Only views, editable `0 = Unlimited` limits + Carrier Offset, Home Screen Widget, 10 languages (with Arabic RTL), and JSON Backup/Restore.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>How to Install &amp; Update</h2>
-        <ol>
-          <li>Tap <strong>Add to AltStore / SideStore</strong> above, or download <code>NetFlow-v0.5.3.ipa</code> directly.</li>
-          <li>If installing manually via <strong>Sideloadly</strong>, <strong>LiveContainer</strong>, or <strong>TrollStore</strong>, open the downloaded <code>.ipa</code> in your sideloading tool.</li>
-          <li>Keep the <strong>same Apple ID</strong> when updating over v0.5.2 to preserve all saved sessions, daily data totals, and settings.</li>
-        </ol>
+        <h2>AltStore / SideStore Source (iOS)</h2>
+        <p>Add this feed URL once to receive future iOS NetFlow updates inside AltStore or SideStore:</p>
+        <div class="codebox" id="sourceUrl">https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json</div>
+        <button class="btn btn-secondary" type="button" onclick="copySource()">Copy Source URL</button>
+        <span id="copyState" style="margin-left: 10px; font-size: 13px; color: #6ee7b7;"></span>
       </section>
     </div>
 
