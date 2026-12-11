@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.5.3",
+          "date": "2026-12-11",
+          "localizedDescription": "v0.5.3: Fixed Dynamic Island background/cross-process updates + Lock Screen Refresh button, tight-fit PiP pill hugging text & icons with PiP themes and optional Ping, +/- controls for Speed Size / Line Thickness / PiP Size, editable GB limits (0 = Unlimited) & Carrier Offset, 10 languages, searchable Settings & reorganized tabs, continuous Ping/Jitter, Keep Screen Awake, Activity Target badges, Best/Worst sessions, Period Comparison, PNG usage cards, Stability Score, Daily Summary Alert, and Lock Screen Sparkline widget.",
+          "downloadURL": "https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa",
+          "size": 1352745,
+          "sha256": "36705604ad50b0732bb2b55392643c6b110ec897f6be855799a1e84fc369555a",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.2",
           "date": "2026-12-10",
           "localizedDescription": "v0.5.2: Reworked floating PiP speed pill (full-opacity display layer, BGRA rendering, CMTimebase, KVO readiness, error diagnostics, simulator crash guard), improved theme contrast across Settings & Tabs, live PiP preview pill, keyboard Done bar, Home metric tiles, pill range selectors, and Tools loading spinners.",
