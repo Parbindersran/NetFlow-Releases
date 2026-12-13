@@ -19,10 +19,13 @@
   </p>
   <p>
     <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Open Web Release Portal</strong></a> ·
+    <a href="https://parbindersran.github.io/NetFlow-Releases/feedback.html"><strong>💬 Report Bug / Feature Request</strong></a> ·
     <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa"><strong>🍎 Download iOS IPA (v1.0.0)</strong></a> ·
     <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk"><strong>🤖 Download Android APK (v1.0.0)</strong></a>
   </p>
 </div>
+
+> **⭐ Support NetFlow:** NetFlow is built solo and shared completely free with zero ads or tracking. If you find it useful, please kindly consider giving this repository a [**Star on GitHub**](https://github.com/Parbindersran/NetFlow-Releases/stargazers) — it genuinely motivates future updates! Have feedback or a bug? [**Submit a Query, Bug, or Feature Request here**](https://parbindersran.github.io/NetFlow-Releases/feedback.html).
 
 ---
 
