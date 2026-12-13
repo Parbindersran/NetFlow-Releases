@@ -16,6 +16,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.0.0",
+          "date": "2026-12-13",
+          "localizedDescription": "v1.0.0: Liquid Glass UI (Crystal / Frosted / High Contrast), fixed PiP auto-popup on minimize + slimmer 5.2:1 Minimal PiP strip, fixed Dynamic Island toggle race + custom trailing readout, dedicated Notification Screen Widget (Notif ON/OFF) + Island ON/OFF quick bar, Traffic Activity detector, Settings-only Speed Units, fixed Usage chart styles + Wi-Fi vs Mobile Scorecard, 10-language localization across screens, Quiet Hours, Settings row icons, and unified .json/.csv Export.",
+          "downloadURL": "https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa",
+          "size": 1482259,
+          "sha256": "aa749bc20fbc562960040c25d88c77af83c6c88801e29b4f23f7aa84202408d7",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.3",
           "date": "2026-12-11",
           "localizedDescription": "v0.5.3: Fixed Dynamic Island background/cross-process updates + Lock Screen Refresh button, tight-fit PiP pill hugging text & icons with PiP themes and optional Ping, +/- controls for Speed Size / Line Thickness / PiP Size, editable GB limits (0 = Unlimited) & Carrier Offset, 10 languages, searchable Settings & reorganized tabs, continuous Ping/Jitter, Keep Screen Awake, Activity Target badges, Best/Worst sessions, Period Comparison, PNG usage cards, Stability Score, Daily Summary Alert, and Lock Screen Sparkline widget.",

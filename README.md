@@ -3,18 +3,18 @@
   <h1>NetFlow — iOS &amp; Android</h1>
   <p><strong>Live Network Speed Monitor, Floating Overlay Pill, Status Bar &amp; Dynamic Island, &amp; On-Device Data Usage Tracker</strong></p>
   <p>
+    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0">
+      <img src="https://img.shields.io/badge/iOS-v1.0.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.0.0" />
+    </a>
     <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.4-android">
       <img src="https://img.shields.io/badge/Android-v0.5.4%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v0.5.4" />
-    </a>
-    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.3">
-      <img src="https://img.shields.io/badge/iOS-v0.5.3%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v0.5.3" />
     </a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-6366F1?style=for-the-badge" alt="100% On-Device" />
   </p>
   <p>
     <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Open Web Release Portal</strong></a> ·
-    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.4-android/NetFlow-Android-v0.5.4.apk"><strong>🤖 Download Android APK (v0.5.4)</strong></a> ·
-    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa"><strong>🍎 Download iOS IPA (v0.5.3)</strong></a>
+    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa"><strong>🍎 Download iOS IPA (v1.0.0)</strong></a> ·
+    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.4-android/NetFlow-Android-v0.5.4.apk"><strong>🤖 Download Android APK (v0.5.4)</strong></a>
   </p>
 </div>
 
@@ -44,7 +44,7 @@
 
 ---
 
-## iOS Download & Install (`v0.5.3`)
+## iOS Download &amp; Install (`v1.0.0`)
 
 ### Option 1 — AltStore / SideStore (Recommended for Auto-Updates)
 Copy and add this source URL inside **AltStore** or **SideStore** (`Sources → +`):
@@ -56,16 +56,23 @@ https://raw.githubusercontent.com/Parbindersran/NetFlow-Releases/main/apps.json
 Or open the [**NetFlow Web Portal**](https://parbindersran.github.io/NetFlow-Releases/) on your iPhone Safari browser for one-tap **Add to AltStore / SideStore** buttons.
 
 ### Option 2 — Direct `.ipa` Sideload (Sideloadly / LiveContainer / TrollStore)
-1. Download [**NetFlow-v0.5.3.ipa**](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa) from the [iOS v0.5.3 Release](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.3).
+1. Download [**NetFlow-v1.0.0.ipa**](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa) from the [iOS v1.0.0 Release](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0).
 2. Sign and install using **Sideloadly**, **AltStore**, **SideStore**, **LiveContainer**, or **TrollStore**.
 3. Keep the **same Apple ID** and bundle ID (`com.parbindersran.NetFlow`) when updating so your sessions and history stay intact.
 
 | Item | Value |
 | --- | --- |
-| **Version** | `0.5.3` |
+| **Version** | `1.0.0` (2026-12-13) |
 | **Minimum iOS** | iOS `17.0`+ (with Liquid Glass enhancements on iOS 26+) |
-| **Package** | `NetFlow-v0.5.3.ipa` (`1,352,745` bytes / `1.29 MiB`) |
-| **SHA-256** | `36705604ad50b0732bb2b55392643c6b110ec897f6be855799a1e84fc369555a` |
+| **Package** | `NetFlow-v1.0.0.ipa` (`1,482,259` bytes / `1.41 MiB`) |
+| **SHA-256** | `aa749bc20fbc562960040c25d88c77af83c6c88801e29b4f23f7aa84202408d7` |
+
+### Highlights in iOS `v1.0.0`
+- **Liquid Glass Redesign:** Specular rim cards, ambient depth orbs, interactive glass pill buttons, and **Crystal / Frosted / High Contrast** preset in Settings.
+- **PiP & Dynamic Island Fixes:** Prevents PiP from auto-opening on minimize when disabled, slimmer `5.2:1` Minimal PiP strip, fixed Dynamic Island toggle race, and selectable trailing metric (`Upload`, `Ping`, `Today`, `Session Avg`).
+- **Notification Screen Widget + Easy Quick Bar:** Dedicated `PiP` / `Notif` / `Island` pill buttons on Home plus iOS 18 Control Center controls.
+- **Fixed Usage Charts & Wi-Fi vs Mobile Scorecard:** Auto MB/GB Y-axis scaling, single-day point visibility, true stacked bars/area/line/step/speed views, plus side-by-side Wi-Fi vs Mobile comparison.
+- **Traffic Activity Detector, 10-Language Settings, Unified Export & Quiet Hours:** Live `Idle / Browsing / HD Stream / Heavy Download / Upload Burst` badge, small Settings row icons, unified `.json` / `.csv` Export button, midnight rollover fix, and GitHub ⭐ CTA.
 
 ---
 
