@@ -6,41 +6,41 @@
     <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0">
       <img src="https://img.shields.io/badge/iOS-v1.0.0%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="iOS v1.0.0" />
     </a>
-    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.4-android">
-      <img src="https://img.shields.io/badge/Android-v0.5.4%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v0.5.4" />
+    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0-android">
+      <img src="https://img.shields.io/badge/Android-v1.0.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.0.0" />
     </a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-6366F1?style=for-the-badge" alt="100% On-Device" />
   </p>
   <p>
     <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Open Web Release Portal</strong></a> ·
     <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa"><strong>🍎 Download iOS IPA (v1.0.0)</strong></a> ·
-    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.4-android/NetFlow-Android-v0.5.4.apk"><strong>🤖 Download Android APK (v0.5.4)</strong></a>
+    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk"><strong>🤖 Download Android APK (v1.0.0)</strong></a>
   </p>
 </div>
 
 ---
 
-## Android Download & Install (`v0.5.4`)
+## Android Download & Install (`v1.0.0`)
 
-1. Download [**NetFlow-Android-v0.5.4.apk**](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.4-android/NetFlow-Android-v0.5.4.apk) from the [Android v0.5.4 Release](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v0.5.4-android).
+1. Download [**NetFlow-Android-v1.0.0.apk**](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk) from the [Android v1.0.0 Release](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0-android).
 2. Open the `.apk` on your Android phone (`Android 8.0+`, API 26–35) and allow installing unknown apps if prompted.
-3. Inside NetFlow, grant **Notifications** (for the 24/7 status-bar live speed monitor) and optionally **Display over other apps** (`SYSTEM_ALERT_WINDOW`) to enable the draggable battery-icon-sized floating pill (`6–28 sp`).
+3. Inside NetFlow, grant **Notifications** (for live numeric speed right in the top status bar and 24/7 monitor bar) and optionally **Display over other apps** (`SYSTEM_ALERT_WINDOW`) to enable the draggable battery-icon-sized floating pill (`6–28 sp`).
 
 | Item | Value |
 | --- | --- |
-| **Version** | `0.5.4` |
+| **Version** | `1.0.0` (2026-12-13) |
 | **Minimum Android** | Android `8.0`+ (API `26`, target SDK `35`) |
-| **Package** | `NetFlow-Android-v0.5.4.apk` (`1,355,564` bytes / `1.29 MiB`) |
+| **Package** | `NetFlow-Android-v1.0.0.apk` (`1,371,948` bytes / `1.31 MiB`) |
 | **Package ID** | `com.parbindersran.netflow` |
-| **SHA-256** | `b8601650ca60f7d2c36ffd94a25ceeae301794bdfe3cb3bdcbdbce9ee0e7131d` |
+| **SHA-256** | `b19a77b2b8f6a07b866d694a63aad5ae94fcfcb4dc9bd889807c1644088a8b17` |
 | **Developer** | **Parbinder Singh Sran** ([@Parbindersran](https://github.com/Parbindersran)) |
 
-### Highlights in Android `v0.5.4`
-- **24/7 Status-Bar Speed Monitor:** Persistent foreground notification showing live Download, Upload, Ping, and today's Wi-Fi/Mobile usage even when minimized or locked.
-- **Draggable Floating Pill Overlay (`6–28 sp`):** Resize down to status-bar battery-icon size (`+` / `−`), Full or Minimal mode, 4 pill themes (`Pitch Black`, `Slate Glass`, `Match Theme`, `Light Pill`), floating over every app.
-- **Live Speed + Stopwatch + StandBy HUD:** Dual-overlay and 7 graph styles, configurable `+` / `−` speed size & line thickness, Laps & average breakdown, and `Awake ON` StandBy HUD.
-- **Usage Analytics & Alerts:** `TrafficStats` delta tracking + rollover safety, editable `0 GB` = Unlimited limits, Carrier Bill Offset calibration, Chart & Table-Only views, CSV/PNG export, Home Screen Widget, Stability Score (`0–100`), Daily Summary notification, and JSON Backup & Restore.
-- **10 Languages & Searchable Settings:** English, Punjabi, Hindi, Spanish, French, German, Portuguese, Arabic (RTL), Chinese, and Japanese.
+### Highlights in Android `v1.0.0`
+- **Status Bar Live Speed Icon (`showSpeedInStatusBar`):** Renders live download speed (or compact dual `↓ / ↑` values) directly into the top Android Status Bar alongside the persistent notification monitor.
+- **Liquid Glass UI Redesign:** Specular-rim glass cards, ambient backdrop glow orbs, speed-tinted Download/Upload cards, small tinted Settings icons, and **Crystal / Frosted / Opaque** preset in Settings.
+- **Traffic Activity State & Home Quick Toggles:** Live `Idle / Browsing / HD Stream / Heavy Download / Upload Burst` badge, dedicated `Pill / Bar / Status` quick toggles on Home, and Settings-only Speed Unit selector.
+- **Usage Charts & Wi-Fi vs Mobile Scorecard:** Fixed 1-day/source chart filtering, switched Data vs Speed trend views, stacked bars/area/line/step graphs, plus Wi-Fi vs Mobile Share/Avg/Uptime scorecard.
+- **Quiet Hours, Slow Speed Watchdog & Rollover Fixes:** Automatic midnight and bill-cycle counter rollovers, Quiet Hours notification silencing, Send Test Alert, unified `.json` / `.csv` Export dialog, full 10-language localization, and GitHub ⭐ CTA.
 
 ---
 
