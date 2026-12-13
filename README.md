@@ -9,6 +9,12 @@
     <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0-android">
       <img src="https://img.shields.io/badge/Android-v1.0.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Android v1.0.0" />
     </a>
+    <a href="https://github.com/Parbindersran/NetFlow-Releases/releases">
+      <img src="https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/total?style=for-the-badge&color=06B6D4&label=Total%20Downloads" alt="Total Downloads" />
+    </a>
+    <a href="https://github.com/Parbindersran/NetFlow-Releases/stargazers">
+      <img src="https://img.shields.io/github/stars/Parbindersran/NetFlow-Releases?style=for-the-badge&color=F59E0B&label=Stars" alt="GitHub Stars" />
+    </a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-6366F1?style=for-the-badge" alt="100% On-Device" />
   </p>
   <p>
@@ -20,7 +26,44 @@
 
 ---
 
-## Android Download & Install (`v1.0.0`)
+## App Screenshots (`v1.0.0`)
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <img src="assets/screenshots/screen-home-live.png" alt="Home & Live Speed Monitor" width="210" /><br/>
+      <strong>Live Speed &amp; Liquid Glass</strong>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/screenshots/screen-usage-scorecard.png" alt="Usage Charts & Scorecard" width="210" /><br/>
+      <strong>Usage &amp; Wi-Fi vs Mobile</strong>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/screenshots/screen-overlays-widgets.png" alt="Status Bar, Dynamic Island & Pill" width="210" /><br/>
+      <strong>Status Bar, Island &amp; Pill</strong>
+    </td>
+    <td align="center" width="25%">
+      <img src="assets/screenshots/screen-settings-glass.png" alt="Settings & Customization" width="210" /><br/>
+      <strong>Settings &amp; 10 Languages</strong>
+    </td>
+  </tr>
+</table>
+
+---
+
+## All Versions &amp; Live Download Counts
+
+| Platform | Version | Package | Live Downloads |
+| --- | --- | --- | --- |
+| **Android** | `v1.0.0` *(Latest)* | [`NetFlow-Android-v1.0.0.apk`](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk) | ![Android v1.0.0 Downloads](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0-android/total?style=flat-square&color=10B981&label=Downloads) |
+| **iOS** | `v1.0.0` *(Latest)* | [`NetFlow-v1.0.0.ipa`](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa) | ![iOS v1.0.0 Downloads](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v1.0.0/total?style=flat-square&color=0EA5E9&label=Downloads) |
+| **Android** | `v0.5.4` | [`NetFlow-Android-v0.5.4.apk`](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.4-android/NetFlow-Android-v0.5.4.apk) | ![Android v0.5.4 Downloads](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.4-android/total?style=flat-square&color=64748B&label=Downloads) |
+| **iOS** | `v0.5.3` | [`NetFlow-v0.5.3.ipa`](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.3/NetFlow-v0.5.3.ipa) | ![iOS v0.5.3 Downloads](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.3/total?style=flat-square&color=64748B&label=Downloads) |
+| **iOS** | `v0.5.2` | [`NetFlow-v0.5.2.ipa`](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v0.5.2/NetFlow-v0.5.2.ipa) | ![iOS v0.5.2 Downloads](https://img.shields.io/github/downloads/Parbindersran/NetFlow-Releases/v0.5.2/total?style=flat-square&color=64748B&label=Downloads) |
+
+---
+
+## Android Download &amp; Install (`v1.0.0`)
 
 1. Download [**NetFlow-Android-v1.0.0.apk**](https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk) from the [Android v1.0.0 Release](https://github.com/Parbindersran/NetFlow-Releases/releases/tag/v1.0.0-android).
 2. Open the `.apk` on your Android phone (`Android 8.0+`, API 26–35) and allow installing unknown apps if prompted.

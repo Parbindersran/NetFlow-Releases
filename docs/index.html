@@ -188,6 +188,41 @@
       font-size: 13px;
     }
     .footer a { color: var(--accent-2); text-decoration: none; }
+    .shots-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .shot-item {
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 10px;
+      text-align: center;
+    }
+    .shot-item img {
+      width: 100%;
+      border-radius: 14px;
+      display: block;
+      margin-bottom: 8px;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .shot-item span {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+    .dl-pill {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(14, 165, 233, 0.18);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #bae6fd;
+    }
   </style>
 </head>
 <body>
@@ -205,6 +240,8 @@
         <div class="badges">
           <span class="badge blue">iOS v1.0.0 (IPA)</span>
           <span class="badge green">Android v1.0.0 (APK)</span>
+          <span class="badge blue" id="totalDownloadsBadge">23+ Total Downloads</span>
+          <span class="badge" id="starsBadge">★ Star on GitHub</span>
           <span class="badge">100% On-Device Privacy</span>
           <span class="badge">By Parbinder Singh Sran</span>
         </div>
@@ -217,12 +254,36 @@
       </div>
     </section>
 
+    <section class="card" style="margin-top: 22px;">
+      <h2>App Screenshots (v1.0.0)</h2>
+      <p>Live speed cards, Liquid Glass design, Android status-bar speed icon, Dynamic Island, floating overlay pill, and Wi-Fi vs Mobile scorecard.</p>
+      <div class="shots-grid">
+        <div class="shot-item">
+          <img src="screenshots/screen-home-live.png" alt="NetFlow Home Live Speed Monitor" />
+          <span>Home &amp; Live Speed</span>
+        </div>
+        <div class="shot-item">
+          <img src="screenshots/screen-usage-scorecard.png" alt="NetFlow Usage Charts and Scorecard" />
+          <span>Usage &amp; Scorecard</span>
+        </div>
+        <div class="shot-item">
+          <img src="screenshots/screen-overlays-widgets.png" alt="Status Bar, Dynamic Island and Floating Pill" />
+          <span>Status Bar, Island &amp; Pill</span>
+        </div>
+        <div class="shot-item">
+          <img src="screenshots/screen-settings-glass.png" alt="NetFlow Liquid Glass Settings" />
+          <span>Liquid Glass Settings</span>
+        </div>
+      </div>
+    </section>
+
     <div class="grid">
       <section class="card">
         <h2>Android Release (v1.0.0)</h2>
         <table class="meta-table">
           <tr><td>Released</td><td>2026-12-13</td></tr>
           <tr><td>File Name</td><td><code>NetFlow-Android-v1.0.0.apk</code></td></tr>
+          <tr><td>Downloads</td><td><span class="dl-pill" data-tag="v1.0.0-android">0 downloads</span></td></tr>
           <tr><td>Size</td><td>1.31 MiB (1,371,948 bytes)</td></tr>
           <tr><td>Min OS</td><td>Android 8.0+ (API 26–35)</td></tr>
           <tr><td>Package ID</td><td><code>com.parbindersran.netflow</code></td></tr>
@@ -235,6 +296,7 @@
         <table class="meta-table">
           <tr><td>Released</td><td>2026-12-13</td></tr>
           <tr><td>File Name</td><td><code>NetFlow-v1.0.0.ipa</code></td></tr>
+          <tr><td>Downloads</td><td><span class="dl-pill" data-tag="v1.0.0">5 downloads</span></td></tr>
           <tr><td>Size</td><td>1.41 MiB (1,482,259 bytes)</td></tr>
           <tr><td>Min OS</td><td>iOS 17.0+</td></tr>
           <tr><td>Bundle ID</td><td><code>com.parbindersran.NetFlow</code></td></tr>
@@ -242,6 +304,17 @@
         <div class="codebox">SHA-256: aa749bc20fbc562960040c25d88c77af83c6c88801e29b4f23f7aa84202408d7</div>
       </section>
     </div>
+
+    <section class="card" style="margin-top: 22px;">
+      <h2>All Versions &amp; Live Download Counts</h2>
+      <table class="meta-table" id="versionsTable">
+        <tr><td><strong>Android v1.0.0</strong></td><td><code>NetFlow-Android-v1.0.0.apk</code></td><td style="text-align:right;"><span class="dl-pill" data-tag="v1.0.0-android">0</span></td></tr>
+        <tr><td><strong>iOS v1.0.0</strong></td><td><code>NetFlow-v1.0.0.ipa</code></td><td style="text-align:right;"><span class="dl-pill" data-tag="v1.0.0">5</span></td></tr>
+        <tr><td><strong>Android v0.5.4</strong></td><td><code>NetFlow-Android-v0.5.4.apk</code></td><td style="text-align:right;"><span class="dl-pill" data-tag="v0.5.4-android">3</span></td></tr>
+        <tr><td><strong>iOS v0.5.3</strong></td><td><code>NetFlow-v0.5.3.ipa</code></td><td style="text-align:right;"><span class="dl-pill" data-tag="v0.5.3">8</span></td></tr>
+        <tr><td><strong>iOS v0.5.2</strong></td><td><code>NetFlow-v0.5.2.ipa</code></td><td style="text-align:right;"><span class="dl-pill" data-tag="v0.5.2">7</span></td></tr>
+      </table>
+    </section>
 
     <div class="grid">
       <section class="card">
@@ -275,6 +348,41 @@
         setTimeout(() => { document.getElementById('copyState').textContent = ''; }, 2000);
       });
     }
+
+    (async function loadLiveStats() {
+      try {
+        const [relRes, repoRes] = await Promise.all([
+          fetch('https://api.github.com/repos/Parbindersran/NetFlow-Releases/releases'),
+          fetch('https://api.github.com/repos/Parbindersran/NetFlow-Releases')
+        ]);
+        if (relRes.ok) {
+          const releases = await relRes.json();
+          let total = 0;
+          const byTag = {};
+          for (const r of releases) {
+            const sum = (r.assets || []).reduce((acc, a) => acc + (a.download_count || 0), 0);
+            byTag[r.tag_name] = sum;
+            total += sum;
+          }
+          const totalEl = document.getElementById('totalDownloadsBadge');
+          if (totalEl) totalEl.textContent = `${total.toLocaleString()} Total Downloads`;
+          document.querySelectorAll('.dl-pill[data-tag]').forEach(el => {
+            const tag = el.getAttribute('data-tag');
+            if (tag in byTag) {
+              const val = byTag[tag];
+              el.textContent = el.closest('#versionsTable') ? `${val}` : `${val} downloads`;
+            }
+          });
+        }
+        if (repoRes.ok) {
+          const repo = await repoRes.json();
+          const starEl = document.getElementById('starsBadge');
+          if (starEl && typeof repo.stargazers_count === 'number') {
+            starEl.textContent = `★ ${repo.stargazers_count} Stars`;
+          }
+        }
+      } catch (_) {}
+    })();
   </script>
 </body>
 </html>
