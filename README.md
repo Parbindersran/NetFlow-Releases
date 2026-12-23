@@ -15,17 +15,21 @@
     <a href="https://github.com/Parbindersran/NetFlow-Releases/stargazers">
       <img src="https://img.shields.io/github/stars/Parbindersran/NetFlow-Releases?style=for-the-badge&color=F59E0B&label=Stars" alt="GitHub Stars" />
     </a>
+    <a href="https://github.com/sponsors/Parbindersran">
+      <img src="https://img.shields.io/badge/Sponsor-%E2%99%A5%20GitHub%20Sponsors-EC4899?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
+    </a>
     <img src="https://img.shields.io/badge/Privacy-100%25%20On--Device-6366F1?style=for-the-badge" alt="100% On-Device" />
   </p>
   <p>
     <a href="https://parbindersran.github.io/NetFlow-Releases/"><strong>🌐 Open Web Release Portal</strong></a> ·
     <a href="https://parbindersran.github.io/NetFlow-Releases/feedback.html"><strong>💬 Report Bug / Feature Request</strong></a> ·
+    <a href="https://github.com/sponsors/Parbindersran"><strong>♥ Sponsor on GitHub</strong></a> ·
     <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0/NetFlow-v1.0.0.ipa"><strong>🍎 Download iOS IPA (v1.0.0)</strong></a> ·
     <a href="https://github.com/Parbindersran/NetFlow-Releases/releases/download/v1.0.0-android/NetFlow-Android-v1.0.0.apk"><strong>🤖 Download Android APK (v1.0.0)</strong></a>
   </p>
 </div>
 
-> **⭐ Support NetFlow:** NetFlow is built solo and shared completely free with zero ads or tracking. If you find it useful, please kindly consider giving this repository a [**Star on GitHub**](https://github.com/Parbindersran/NetFlow-Releases/stargazers) — it genuinely motivates future updates! Have feedback or a bug? [**Submit a Query, Bug, or Feature Request here**](https://parbindersran.github.io/NetFlow-Releases/feedback.html).
+> **⭐ Support NetFlow:** NetFlow is built solo and shared completely free with zero ads or tracking. If you find it useful, please kindly consider giving this repository a [**Star on GitHub**](https://github.com/Parbindersran/NetFlow-Releases/stargazers) or supporting via [**GitHub Sponsors ♥**](https://github.com/sponsors/Parbindersran) (choose a `$2 / $5 / $15` tier or `$1–$500` custom amount, with option to show your name or donate anonymously on the [Supporters Wall](https://parbindersran.github.io/NetFlow-Releases/#sponsor-section)) — it genuinely motivates future updates! Have feedback or a bug? [**Submit a Query, Bug, or Feature Request here**](https://parbindersran.github.io/NetFlow-Releases/feedback.html).
 
 ---
 
